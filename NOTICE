@@ -1,0 +1,20 @@
+Copyright (2026) Databricks, Inc.
+
+This Software includes software developed at Databricks (https://www.databricks.com/) and its use is subject to the included LICENSE file.
+
+This Software uses the following open source projects, which are not covered by the LICENSE file and remain under their own licenses:
+
+Turf.js - https://github.com/Turfjs/turf
+Licensed under the MIT License.
+
+H3-js - https://github.com/uber/h3-js
+Licensed under the Apache License, Version 2.0.
+
+MapLibre GL JS - https://github.com/maplibre/maplibre-gl-js
+Copyright (c) 2023, MapLibre contributors. Licensed under the BSD 3-Clause License.
+
+React and React DOM - https://github.com/facebook/react
+Copyright (c) Meta Platforms, Inc. and affiliates. Licensed under the MIT License.
+
+Map data (c) OpenStreetMap contributors, available under the Open Database License (https://www.openstreetmap.org/copyright).
+Map tiles (c) CARTO (https://carto.com/attributions).
